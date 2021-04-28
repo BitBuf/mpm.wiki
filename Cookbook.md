@@ -1,0 +1,51 @@
+# MPM Cookbook
+
+**A collection of commands that you'll likely be using.**
+
+## Environments
+
+Commands to manage your environments.
+
+### Creating Environments
+
+```
+mpm env create <ENVIRONMENTS>
+```
+
+So, for example:
+
+```
+mpm env create 1.8.9 test 1.12.2
+```
+
+will create 3 new environments, named `1.8.9`, `test` and `1.12.2`.
+
+### Removing Environments
+
+```
+mpm env remove <ENVIRONMENTS>
+```
+
+So, for example:
+
+```
+mpm env remove 1.8.9 test 1.12.2
+```
+
+will delete the 3 existing environments, named `1.8.9`, `test` and `1.12.2`.
+
+## Accounts
+
+Commands to manage your accounts.
+
+### Adding An Account
+
+```
+mpm account add <EMAIL> <PASSWORD> <IGN>
+```
+
+### Removing An Account
+
+```
+mpm account remove <EMAIL>
+```
