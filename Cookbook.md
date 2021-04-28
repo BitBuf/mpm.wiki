@@ -1,6 +1,6 @@
 # MPM Cookbook
 
-**A collection of commands that you'll likely be using.**
+**A quick guide to all the commands and what they do.**
 
 ## Installing Packages
 
@@ -77,3 +77,17 @@ mpm account add <EMAIL> <PASSWORD> <IGN>
 ```
 mpm account remove <EMAIL>
 ```
+
+## Miscellaneous
+
+```
+mpm -V
+```
+
+Prints version information.
+
+```
+mpm -h
+```
+
+Prints a rudimentary help message.
