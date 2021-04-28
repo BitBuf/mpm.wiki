@@ -2,6 +2,20 @@
 
 **A collection of commands that you'll likely be using.**
 
+## Installing Packages
+
+```
+mpm install <PACKAGES>
+```
+
+So, for example:
+
+```
+mpm install 1.8.9 1.12.2-forge
+```
+
+will install the packages `1.8.9` and `1.12.2-forge`.
+
 ## Environments
 
 Commands to manage your environments.
