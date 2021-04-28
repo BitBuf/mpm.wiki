@@ -1,3 +1,6 @@
 # Welcome to the MPM wiki!
 
-**MPM is a command line tool that essentially acts as a Minecraft launcher. Combined with mods like [HeadlessForge](hlf) and [Baritone](brt), it can be used to create some crazy fully automated, headless systems.**
+**MPM is a command line tool that essentially acts as a Minecraft launcher. Combined with mods like [HeadlessForge](https://github.com/3arthqu4ke/HeadlessForge) and [Baritone](https://github.com/cabaletta/baritone), it can be used to create some crazy fully automated, headless systems.**
+
+## Contents
+
