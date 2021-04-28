@@ -16,6 +16,20 @@ mpm install 1.8.9 1.12.2-forge
 
 will install the packages `1.8.9` and `1.12.2-forge`.
 
+## Launching Packages
+
+```
+mpm launch <PACKAGE> <ENVIRONMENT> [EMAIL] [--otherArgs]
+```
+
+So, for example:
+
+```
+mpm launch 1.12.2-forge headlessforge johndoe@example.com
+```
+
+will launch the package `1.12.2-forge` under the `headlessforge` environment, with the account that has the email `johndoe@example.com`.
+
 ## Environments
 
 Commands to manage your environments.
