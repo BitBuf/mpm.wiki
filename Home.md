@@ -5,7 +5,7 @@
 ## Contents
 
 - [Cookbook / Quick Guide](Cookbook)
-- [1. The Basics](1.-Basics)
+- [1. The Basics](1.-The-Basics)
 - [2. Settings](2.-Settings)
 - [3. Package Development](3.-Package-Development)
 - [4. Headless Baritone](https://github.com/iBuyMountainDew/mpm/wiki/4.-Use-Case:-Headless-Baritone)
